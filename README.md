@@ -1,8 +1,8 @@
-### yo
+born in canada. raised everywhere else.
 
-born in canada, raised around the world.  
-front end, data, and the glue in between.  
-ts, python, rust.
+i build the interfaces people touch and the data behind them,  
+and i'm usually the one wiring the two together.
 
-most of it lives in private repos.  
-the graph is the proof.
+`typescript` `python` `rust`
+
+the code is mostly private. the graph isn't.
