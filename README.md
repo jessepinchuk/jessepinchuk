@@ -1,5 +1,5 @@
 kp.  
-ts. python. rust.  
-front end to data.  
+front end is fun.  
+data is sometimes rusty.  
 wiring things together.
 bridges burn. you live and learn.
