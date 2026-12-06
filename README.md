@@ -1,4 +1,5 @@
-kp.  
-react.
-wiring things together.
-bridges burn. you live and learn.
+kp.<br>
+react.<br>
+wiring things together.<br>
+bridges burn.<br>
+you live and learn.
