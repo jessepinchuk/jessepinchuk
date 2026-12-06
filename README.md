@@ -1,5 +1,4 @@
 kp.  
-front end is fun.  
-data is sometimes rusty.  
+react.
 wiring things together.
 bridges burn. you live and learn.
